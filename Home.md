@@ -4,6 +4,29 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 > English-speaking people should be on the English translation.<br>
 ![Translation](http://i.imgur.com/U1pO6Jh.jpg)
 
+## ダウンロード
+
+
+**[Release](https://github.com/bookyakuno/Blender-Scramble-Addon/releases)**
+
+* **[01_インストール (Installation)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/01_%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-(Installation))**
+
+
+## 2.8x向けバージョンについて(ver1.0.1-)
+
+
+**Blender2.8x向けバージョンは、完全にアップデートされていません。**<br>
+メニューやボタンがない場合や、ボタンはあるものの反応しない場合・Blender標準機能として実装されて機能が重複している場合などがあります。<br>
+個人で完全に対処しきれないので、バグ報告やプルリクエストがあれば修正されるかも知れません。<br>
+
+
+## リンク
+
+[忘却まとめ](https://bookyakuno.com/scramble-addon/)
+[Blender Artists](https://blenderartists.org/t/scramble-addon-blender2-8ver/1249433)
+
+
+
 ## もくじ(Index)
 
 
@@ -49,3 +72,11 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 * **[表示(Display)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E8%A1%A8%E7%A4%BA(Display))**
 * **[頂点カラー(Vertex Colors)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%AB%E3%83%A9%E3%83%BC(Vertex-Colors))**
 * **[頂点グループ(Vertex Group)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97(Vertex-Group))**
+
+
+
+## クレジット
+
+原作：さいでんか<br>
+このGithubでの公開：忘却野(https://github.com/bookyakuno/Blender-Scramble-Addon)<br>
+Blender2.8への対応：nikogoli, 忘却野<br>
