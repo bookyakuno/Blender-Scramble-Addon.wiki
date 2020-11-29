@@ -3,32 +3,32 @@
 ### ◆"Properties" Area > "Bone Constraints" Tab
 ---------------------------------------
 
-<details><summary>Buttons' positions (image)</summary>
+<details open="True"><summary>Buttons' positions (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const_EG.png)
 
 </details>
 
-* **Quick child**&emsp;&emsp;<u>(only when two bones are selected)</u><br>
+* **Quick child**<br>
     Add child constraint to the active bone setting the selected bone as parent.<br>
     　<br>
 
-* **Set Chain Length of IK**&emsp;&emsp;<u>(only when two bones are selected)</u><br>
+* **Set Chain Length of IK**<br>
     Set chain length of the active bone's IK so that the chain's end is the selected bone.<br>
     　<br>
 
-* **Set Pole Target of IK**&emsp;&emsp;<u>(only when two bones are selected)</u><br>
+* **Set Pole Target of IK**<br>
     Set the selected bone as Pole Target of the active bone's IK.<br>
     　<br>
 
-* **Set Pole Angle of IK**&emsp;&emsp;<u>(only when bones with IK are selected)</u><br>
+* **Set Pole Angle of IK**<br>
     Set pole angle of the selected bone so that its location is equal to the rest position's one.<br>
     　<br>
 
 
 ### ◆"Properties" Area > "Bone" Tab
 ---------------------------------------
-<details><summary>Buttons' positions (image)</summary>
+<details open="True"><summary>Buttons' positions (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_name_EG.png)
 
@@ -52,25 +52,26 @@
 ### ◆"Properties" Area > "Bone" Tab > "Inverse Kinematics" Panel
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_IK_EG.png)
 
 </details>
 
-* **Reverse min & max**&emsp;&emsp;<u><u>(only when max and min are different)</u></u><br>
+* **Reverse min & max**<br>
     Choose axes and reverse their minimum and maximum angles for IK Limit.<br>
     　<br>
 
-* **Copy to other axes**&emsp;&emsp;<u>(only when IK settings are changed)</u><br>
+* **Copy to other axes**<br>
     Choose an axis and copy its IK settings to other axes.<br>
+    (Enabled only when IK settings are changed)<br>
     　<br>
 
-* **Reset IK Settings**&emsp;&emsp;<u>(only when IK settings are changed)</u><br>
+* **Reset IK Settings**<br>
     Reset all of IK settings.<br>
     　<br>
 
-* **Copy IK Setting to selected bones**&emsp;&emsp;<u>(only when two or more bones are selected)</u><br>
+* **Copy IK Setting to selected bones**<br>
     Copy active bone's IK settings to other selected bones.<br>
     　<br>
 
@@ -78,13 +79,13 @@
 ### ◆"Properties" Area > "Bone" Tab > "Relations" Panel
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_relations_EG.png)
 
 </details>
 
-* **Copy Relations Settings**&emsp;&emsp;<u>(only when two or more bones are selected)</u><br>
+* **Copy Relations Settings**<br>
     Copy axtive bone's relations settings to other selected bones.<br>
     　<br>
 
@@ -93,17 +94,17 @@
 
 ---------------------------------------
 
-<details><summary>Buttons' positions and sub menus (image)</summary>
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
 ![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_trans_EG.png)
 
 </details>
 
-* **Copy Bone Transform**&emsp;&emsp;<u>(only when two or more bones are selected)</u><br>
+* **Copy Bone Transform**<br>
     Copy active bone's location / rotation / scale to other selected bones.<br>
     　<br>
 
-* **Copy Transform Locks Settings**&emsp;&emsp;<u>(only when two or more bones are selected)</u><br>
+* **Copy Transform Locks Settings**<br>
     Copy active bone's lock of location / rotation / scale to other selected bones.<br>
     　<br>
 
@@ -117,25 +118,25 @@
 ### ◆「プロパティ」エリア > 「ボーンコンストレイント」タブ 
 ---------------------------------------
 
-<details><summary>ボタンの位置(画像)</summary>
+<details open="True"><summary>ボタンの位置(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_const.png)
 
 </details>
 
-* **クイック・チャイルド**　　<u>( 2つのボーンを選択時のみ )</u><br>
+* **クイック・チャイルド**<br>
     第二選択ボーンを親として、アクティブなボーンにチャイルドコンストレイントを追加します。<br>
     　<br>
 
-* **IKのチェーンの長さを設定**　　<u>( 2つのボーンを選択時のみ )</u><br>
+* **IKのチェーンの長さを設定**<br>
     第二選択ボーンが終端になるように、アクティブなボーンのIKのチェーン数を設定します。<br>
     　<br>
 
-* **IKのポールターゲットを設定**　　<u>( 2つのボーンを選択時のみ )</u><br>
+* **IKのポールターゲットを設定**<br>
     第二選択ボーンをアクティブなボーンのIKのポールターゲットに設定します。<br>
     　<br>
 
-* **IKのポール角度を設定**　　<u>( IKが設定されたボーンを選択時のみ )</u><br>
+* **IKのポール角度を設定**<br>
     選択したボーンの位置がレスト位置と同じになるように、IKのポール角度を設定します。<br>
     ポールターゲットの設定やポールターゲットの移動によってIKを設定したボーンの位置が変わった場合、この機能によってボーンを元の位置に戻すことができます。<br>
     　<br>
@@ -144,7 +145,7 @@
 ### ◆「プロパティ」エリア > 「ボーン」タブ
 ---------------------------------------
 
-<details><summary>ボタンの位置(画像)</summary>
+<details open="True"><summary>ボタンの位置(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_name.png)
 
@@ -168,27 +169,28 @@
 ### ◆「プロパティ」エリア > 「ボーン」タブ > 「インバースキネマティクス (IK)」パネル
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_IK.png)
 
 </details>
 
-* **最大/最小を反転**　　<u>( 最大と最小が異なるときのみ )</u><br>
+* **最大/最小を反転**<br>
     軸を選び、その軸におけるIK制限の最小角と最大角を反転させます。<br>
     <br>
     　<br>
 
-* **他軸にコピー**　　<u>( IK設定が初期状態でないときのみ )</u><br>
+* **他軸にコピー**<br>
     軸を選び、その軸のIK設定を他の軸にコピーします。<br>
+    ( IK設定が初期状態でないときのみ可能 )<br>
     <br>
     　<br>
 
-* **IK設定をリセット**　　<u>( IK設定が初期状態でないときのみ )</u><br>
+* **IK設定をリセット**<br>
     全てのIK設定を初期化します。<br>
     　<br>
 
-* **IK設定を他の選択ボーンにコピー**　　<u>( 2つ以上のボーンを選択時のみ )</u><br>
+* **IK設定を他の選択ボーンにコピー**<br>
     アクティブなボーンのIK設定を、他の選択ボーンにコピーします。<br>
     　<br>
 
@@ -196,13 +198,13 @@
 ### ◆「プロパティ」エリア > 「ボーン」タブ > 「関係」パネル
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_relations.png)
 
 </details>
 
-* **関係設定をコピー**　　<u>( 2つ以上のボーンを選択時のみ )</u><br>
+* **関係設定をコピー**<br>
     アクティブなボーンの関係設定を、他の選択ボーンにコピーします。<br>
     　<br>
 
@@ -211,17 +213,17 @@
 
 ---------------------------------------
 
-<details><summary>ボタンの位置とサブメニュー(画像)</summary>
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
 ![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_trans.png)
 
 </details>
 
-* **ボーンの変形をコピー**　　<u>( 2つ以上のボーンを選択時のみ )</u><br>
+* **ボーンの変形をコピー**<br>
     アクティブなボーンの位置・回転・スケールを、他の選択ボーンにコピーします。<br>
     　<br>
 
-* **トランスフォームのロック設定をコピー**　　<u>( 2つ以上のボーンを選択時のみ )</u><br>
+* **トランスフォームのロック設定をコピー**<br>
     アクティブなボーンの位置・回転・スケールのロック設定を、他の選択ボーンにコピーします<br>
     　<br>
 
