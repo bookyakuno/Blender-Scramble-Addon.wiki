@@ -1,23 +1,65 @@
+<details><summary><strong>English</strong></summary><div>
 
-* **「プロパティ」エリア > 「メッシュデータ」タブ > 「UVマップ」パネル**
-* **―("Properties" Area > "Mesh" Tab > "UV Maps" Panel)**
-    * **まとめてUVをリネーム**
-    * **―(Altogether Rename UV)**
-        * 選択オブジェクト内の指定UVをまとめて改名します
-        * ―(Renames selected objects within designated UV together)
-    * **まとめて指定名のUVを削除**
-    * **―(Delete UVs specify name)**
-        * 指定した名前と同じ名のUVを、選択オブジェクトから削除します
-        * ―(Removes selection from UV same name as specified)
-    * **UV名を変更**
-    * **―(Rename UV)**
-        * アクティブなUVの名前を変更します(テクスチャのUV指定もそれに伴って変更します)
-        * ―(Renames active UV (UV texture also changes accordingly))
-    * **未使用のUVを削除**
-    * **―(Remove Unused UV)**
-        * アクティブなオブジェクトのマテリアルで未使用なUVを全削除します(他の部分に使われているUVは消してしまいます)
-        * ―(Active object material (UV is used in other parts disappear) delete unused UV coordinates to all)
-    * **UVを移動**
-    * **―(Move UV)**
-        * アクティブなオブジェクトのUVを移動して並び替えます
-        * ―(Sorts, by moving active object's UV)
+
+### ◆ "Properties" Area > "Mesh" Tab > "UV Maps" Panel
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/UV_slot_EG.png)
+
+</details>
+
+* **Move UV**<br>
+    Move the UV up or down of the active object.<br>
+    　<br>
+
+* **Remove Unselected UV**<br>
+    Remove the unselected UV Maps of the active object.<br>
+    　<br>
+
+* **Rename specific UVs Together**<br>
+    Rename the selected objects' UV Maps with specific name to the designated one.<br>
+    (Enabled when two or more objects are selected)<br>
+    　<br>
+
+* **Delete specific UVs together**<br>
+    Removes the selected objects' UV Maps with specific name.<br>
+    (Enabled when two or more objects are selected)<br>
+    　<br>
+
+
+</div></details>
+
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「プロパティ」エリア > 「メッシュデータ」タブ > 「UVマップ」パネル
+---------------------------------------
+
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/UV_slot.png)
+
+</details>
+
+* **UVを移動**<br>
+    アクティブなオブジェクトのUVを上下に移動します。<br>
+    　<br>
+
+* **非選択なUVを削除**<br>
+    アクティブなオブジェクトのUVのうち、選択されていないものを削除します。<br>
+    　<br>
+
+* **特定の名前のUVをまとめてリネーム**<br>
+    選択された各オブジェクトにおいて、特定の名前のUVを指定した名前に変更します。<br>
+    ( 2つ以上のオブジェクトを選択時のみ実行可能 )<br>
+    　<br>
+
+* **特定の名前のUVをまとめて削除**<br>
+    選択された各オブジェクトにおいて、特定の名前のUVを削除します。<br>
+    ( 2つ以上のオブジェクトを選択時のみ実行可能 )<br>
+    　<br>
+
+</div></details>
