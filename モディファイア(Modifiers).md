@@ -1,71 +1,234 @@
+<details><summary><strong>English</strong></summary><div>
 
-* **「プロパティ」エリア > 「モディファイア」タブ**
-* **―("Properties" Area > "Modifiers" Tab)**
-    * **全モディファイア適用**
-    * **―(Apply All Modifiers)**
-        * 選択オブジェクトの全てのモディファイアを適用します
-        * ―(Applies to all modifiers of selected object)
-    * **全モディファイア削除**
-    * **―(Remove All Modifiers)**
-        * 選択オブジェクトの全てのモディファイアを削除します
-        * ―(Remove all modifiers of selected object)
-    * **ビューへのモディファイア適用を切り替え**
-    * **―(Switch Modifiers Apply/Unapply to View)**
-        * 選択オブジェクトの全てのモディファイアのビューへの適用を切り替えます
-        * ―(Shows or hides application to view all modifiers of selected object)
-    * **モディファイア使用を同期**
-    * **―(Sync Modifiers Use)**
-        * 選択オブジェクトのレンダリング時/ビュー時のモディファイア使用を同期します
-        * ―(synchronized modifier used when rendering selection / view)
-    * **全モディファイアの展開/閉じるを切り替え**
-    * **―(Toggle all modifiers expand/close)**
-        * アクティブオブジェクトの全モディファイアを展開/閉じるを切り替え(トグル)します
-        * ―(Expand / collapse all modifiers of active objects to switch (toggle))
-    * **モディファイア適用+統合**
-    * **―(Apply modifiers + join)**
-        * オブジェクトのモディファイアを全適用してから統合します
-        * ―(integration from object's modifiers to apply all)
-    * **モディファイア名を自動でリネーム**
-    * **―(Auto rename modifier names)**
-        * 選択オブジェクトのモディファイア名を参照先などの名前にリネームします
-        * ―(Rename selected object modifier name refers to, for example,)
-    * **ブーリアンを追加**
-    * **―(Add Boolean)**
-        * アクティブオブジェクトにその他選択オブジェクトのブーリアンを追加
-        * ―(Additional Boolean selected objects to an active object)
-    * **ブーリアンを適用**
-    * **―(Apply Boolean)**
-        * アクティブオブジェクトにその他選択オブジェクトのブーリアンを適用
-        * ―(Apply to Boolean objects and other active objects)
-    * **レンダリング時の細分化数を設定**
-    * **―(Set number of subdivision when rendering)**
-        * 選択したオブジェクトのサブサーフモディファイアのレンダリング時の細分化数を設定します
-        * ―(Sets number of subdivisions during rendering of selected object subsurfmodifaia)
-    * **プレビュー・レンダリングの細分化数を同じに**
-    * **―(Sync subsurf level preview or rendering)**
-        * 選択したオブジェクトのサブサーフモディファイアのプレビュー時とレンダリング時の細分化数を同じに設定します
-        * ―(Set in same subdivision of subsurfmodifaia of selected object when you preview and rendering time)
-    * **最適化表示を設定**
-    * **―(Set Optimization)**
-        * 選択したオブジェクトのサブサーフモディファイアの最適化表示を設定します
-        * ―(Sets optimization of subsurfmodifaia of selected object)
-    * **選択オブジェクトのサブサーフを削除**
-    * **―(Delete Subsurfs selected objects)**
-        * 選択したオブジェクトのサブサーフモディファイアを削除します
-        * ―(Removes selected object subsurfmodifaia)
-    * **選択オブジェクトにサブサーフを追加**
-    * **―(Add Subsurfs selected objects)**
-        * 選択したオブジェクトにサブサーフモディファイアを追加します
-        * ―(Add subsurfmodifaia to selected object)
-    * **アーマチュアの「体積を維持」をまとめて設定**
-    * **―(Set armature "Preserve Volume")**
-        * 選択したオブジェクトのアーマチュアモディファイアの「体積を維持」をまとめてオン/オフします
-        * ―(Armtuamodifaia selected objects keep volume together off and on the)
-    * **クイックカーブ変形**
-    * **―(Quick Curve Transform)**
-        * すばやくカーブモディファイアを適用します
-        * ―(Quickly apply curve modifier)
-    * **クイック配列複製+カーブ変形**
-    * **―(Quick Array + Curve Transform)**
-        * すばやく配列複製モディファイアとカーブモディファイアを適用します
-        * ―(Quickly apply curve modifier with modifiers array replication)
+
+### ◆ "Properties" Area > "Modifiers" Tab
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_menu_EG.png)
+
+</details>
+
+#### Buttons at the tab
+---------------------------------------
+
+* **Rename All**<br>
+    Set the names of all the selected objects' modifiers to the names of their target objects.<br>
+    　<br>
+
+* **Apply All**<br>
+    Apply all the selected objects' modifiers.<br>
+    　<br>
+
+* **Remove All**<br>
+    Remove all the selected objects' modifiers.<br>
+    　<br>
+
+* **Show / Hide**<br>
+    Toggle display states in viewport of all the selected objects' modifiers.<br>
+    　<br>
+
+* **Expand / Close**<br>
+    Toggle all modifier panels' expansion-states of the active object.<br>
+    　<br>
+
+* **Match Display State**<br>
+    Match display states in viewport of all the selected objects' modifiers to the states during rendering, or vice verse.<br>
+    　<br>
+
+* **Apply Modifiers and Join Objects**<br>
+    Apply all the selected objects' modifiers, and join them into the active object.<br>
+    　<br>
+    　<br>
+
+
+#### ◇Subdivision Surface Menu
+---------------------------------------
+
+<details open="True"><summary>Sub menus (image)</summary>
+
+![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_subsurf_EG.png)
+
+</details>
+
+* **Add Subdivision Surface**<br>
+    Add Subdivision Surface modifiers to the selected objects.<br>
+    　<br>
+
+* **Delete Subdivision Surface**<br>
+    Remove Subdivision Surface modifiers from the selected objects.<br>
+    　<br>
+
+* **Set number of subdivisions when rendering**<br>
+    Set 'number of subdivisions when rendering' property of the selected objects' Subdivision Surface modifiers.<br>
+    　<br>
+
+* **Match number of subdivisions in viewport and rendering**<br>
+    Match display states in viewport of all the selected objects' modifiers to the states during rendering, or vice verse.<br>
+    　<br>
+
+* **Set Optimization**<br>
+    Set 'Optimal Display' property of the selected objects' Subdivision Surface modifiers.<br>
+    　<br>
+    　<br>
+
+#### ◇Armature Menu
+---------------------------------------
+
+<details open="True"><summary>Sub menus (image)</summary>
+
+![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_armature_EG.png)
+
+</details>
+
+* **Set 'Preserve Volume' property**<br>
+    Set 'Preserve Volume' property of the selected objects' Armature modifiers.<br>
+    　<br>
+    　<br>
+
+
+#### ◇Boolean Menu
+---------------------------------------
+
+* **Add Boolean**<br>
+    Add to the active object Boolean modifiers that refer to each of the other selected objects.<br>
+    　<br>
+
+* **Add and Apply Boolean**<br>
+    Add and apply to the active object Boolean modifiers that refer to each of the other selected objects.<br>
+    　<br>
+    　<br>
+
+
+#### ◇Curve Menu
+---------------------------------------
+
+* **Add Curve**<br>
+    Add to the active object Curve modifier that refers to the selected curve object.<br>
+    　<br>
+
+* **Add Array and Curve**<br>
+    Add to the active object Array modifier and Curve modifier that refers to the selected curve object.<br>
+    　<br>
+
+</div></details>
+
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「プロパティ」エリア > 「モディファイア」タブ
+---------------------------------------
+
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_menu.png)
+
+</details>
+
+#### ◇タブ内のボタン
+---------------------------------------
+
+* **全てリネーム**　　<br>
+    選択された各オブジェクトにおいて、全てのモディファイア名をモディファイアの参照先オブジェクト名にリネームします。<br>
+    　<br>
+
+* **全て適用**　　<br>
+    選択された各オブジェクトにおいて、全てのモディファイアを適用します。<br>
+    　<br>
+
+* **全て削除**　　<br>
+    選択された各オブジェクトにおいて、全てのモディファイアを削除します。<br>
+    　<br>
+
+* **表示 / 非表示**　　<br>
+    選択された各オブジェクトにおいて、全てのモディファイアのビューでの表示状態を切り替えます。<br>
+    　<br>
+
+* **展開 / 閉じる**　　<br>
+    アクティブなオブジェクトにおいて、全てのモディファイアのパネル展開状態を切り替えます。<br>
+    　<br>
+
+* **表示設定を同期**　　<br>
+    選択された各オブジェクトの全てのモディファイアにおいて、ビューとレンダリングにおける表示状態をどちらかの状態に一致させます。<br>
+    　<br>
+
+* **モディファイア適用 + オブジェクト統合**<br>
+    選択された各オブジェクトにおいて全てのモディファイアを適用し、アクティブなオブジェクトに統合します。<br>
+    　<br>
+    　<br>
+
+
+#### ◇サブディビジョンサーフェスのメニュー
+---------------------------------------
+
+<details open="True"><summary>サブメニュー(画像)</summary>
+
+![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_subsurf.png)
+
+</details>
+
+* **サブディビジョンサーフェスを追加**　　<br>
+    選択された各オブジェクトにサブディビジョンサーフェスモディファイアを追加します。<br>
+    　<br>
+
+* **サブディビジョンサーフェスを削除**<br>
+    選択された各オブジェクトのサブディビジョンサーフェスモディファイアを削除します。<br>
+    　<br>
+
+* **レンダリング時の細分化数を設定**<br>
+    選択された各オブジェクトのサブディビジョンサーフェスモディファイアの、レンダリング時の細分化数を設定します。<br>
+    　<br>
+
+* **プレビューとレンダリングの細分化数を揃える**<br>
+    選択された各オブジェクトにおいて、サブディビジョンサーフェスモディファイアの細分化数をプレビュー時とレンダリング時のどちらかの状態に一致させます。<br>
+    　<br>
+
+* **最適化表示を設定**<br>
+    選択された各オブジェクトのサブディビジョンサーフェスモディファイアの、最適化表示を設定します。<br>
+    　<br>
+    　<br>
+
+
+#### ◇アーマチュアのメニュー
+---------------------------------------
+
+<details open="True"><summary>サブメニュー(画像)</summary>
+
+![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_armature.png)
+
+</details>
+
+* **「体積を維持」を設定**<br>
+    選択された各オブジェクトのアーマチュアモディファイアの、「体積を維持」を設定します。<br>
+    　<br>
+    　<br>
+
+
+#### ◇ブーリアンのメニュー
+---------------------------------------
+
+* **ブーリアンを追加**<br>
+    アクティブオブジェクトに対し、他の選択オブジェクトそれぞれを対象にしたブーリアンモディファイアを追加します。<br>
+    　<br>
+
+* **ブーリアンを追加 + 適用**<br>
+    アクティブオブジェクトに対し、他の選択オブジェクトそれぞれを対象にしたブーリアンモディファイアを追加し、適用します。<br>
+    　<br>
+    　<br>
+
+
+#### ◇カーブのメニュー
+---------------------------------------
+
+* **カーブを追加**<br>
+    アクティブなオブジェクトに対し、選択されたカーブオブジェクトを対象にしたカーブモディファイアを追加します。<br>
+    　<br>
+
+* **配列複製とカーブを追加**<br>
+    アクティブなオブジェクトに対して配列複製モディファイアを追加し、さらに選択されたカーブオブジェクトを対象にしたカーブモディファイアを追加します。<br>
+    　<br>
+
+
+</div></details>
