@@ -1,23 +1,84 @@
+<details><summary><strong>English</strong></summary><div>
 
-* **「情報」エリア > 「レンダー」メニュー**
-* **―("Info" Area > "Render" Menu)**
-    * **解像度の倍率を設定**
-    * **―(Set multi of resolution)**
-        * 設定解像度の何パーセントの大きさでレンダリングするか設定します
-        * ―(Set to be rendered settings resolution percentage?)
-    * **レンダースロットを設定**
-    * **―(Set Render Slot)**
-        * レンダリング結果を保存するスロットを設定します
-        * ―(Sets slot to save rendering results)
-    * **スレッド数を切り替え**
-    * **―(Switch Use Threads)**
-        * レンダリングに使用するCPUのスレッド数を切り替えます
-        * ―(Toggles thread number of CPUS used to render)
-    * **レンダリング時のサブサーフレベルをまとめて設定**
-    * **―(Set Subsurf levels during rendering)**
-        * レンダリング時に適用するサブサーフの細分化レベルをまとめて設定します
-        * ―(Together sets granularity of Subsurf applied during rendering)
-    * **レンダリング時のサブサーフレベルをプレビュー値と同期**
-    * **―(Sync preview value when rendering Subsurf levels)**
-        * 全オブジェクトのレンダリング時に適用するサブサーフの細分化レベルを、プレビューでのレベルへと設定します
-        * ―(Granularity of Subsurf apply when rendering entire object sets level in preview)
+
+### ◆ "Properties" Area > "Render" Tab > "Render" Panel
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render_EG.png)
+
+</details>
+
+* **Render as "Image"**<br>
+    Render active scene as image.<br>
+    　<br>
+
+* **Render as "Animation"**<br>
+    Render active scene as animation.<br>
+    　<br>
+
+* **Render from Command Line**<br>
+    Render the current blend file from command line.<br>
+    　<br>
+
+
+### ◆ "Properties" Area > "Render" Tab > "Bake" Panel
+---------------------------------------
+
+<details open="True"><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render_bake_EG.png)
+
+</details>
+
+* **Crate New Image for Bake**<br>
+    Create a new image to use for bake.<br>
+    (Only when render engine is 'Cycles')<br>
+    　<br>
+
+
+</div></details>
+
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「プロパティ」エリア > 「レンダー」タブ > 「レンダー」パネル
+---------------------------------------
+
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render.png)
+
+</details>
+
+* **「静止画」としてレンダリング**<br>
+    アクティブなシーンを静止画としてレンダリングします。<br>
+    　<br>
+
+* **「アニメーション」としてレンダリング**<br>
+    アクティブなシーンをアニメーションとしてレンダリングします。<br>
+    　<br>
+
+* **バックグラウンドでレンダリング**<br>
+    コマンドラインから現在のblendファイルのレンダリングを行います。<br>
+    　<br>
+
+
+### ◆ 「プロパティ」エリア > 「レンダー」タブ > 「ベイク」パネル
+---------------------------------------
+
+<details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/render_bake.png)
+
+</details>
+
+* **ベイク用の画像を新規に作成**<br>
+    ベイクに使うための新規画像を作成します。<br>
+    ※レンダリングエンジンが「Cycles」である場合のみ<br>
+    　<br>
+
+
+</div></details>
