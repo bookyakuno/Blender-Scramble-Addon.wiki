@@ -1,121 +1,315 @@
-
-* **「3Dビュー」エリア > 「ポーズ」モード > 「ポーズ」メニュー > 「コンストレイント」メニュー**
-* **―("3D View" Area > "Pose" Mode > "Pose" Menu > "Constraints" Menu)**
-    * **IK回転制限をコンストレイント化**
-    * **―(IK Rotation Limit to Constraints)**
-        * IKの回転制限設定をコンストレイントの回転制限設定にコピー
-        * ―(Copy rotation constraint restrictions IK rotation restriction settings)
-
-* **「3Dビュー」エリア > 「ポーズ」モード > 「ポーズ」メニュー > 「表示/隠す」メニュー**
-* **―("3D View" Area > "Pose" Mode > "Pose" Menu > "Show/Hide" Menu)**
-    * **選択しているものを選択不可に**
-    * **―(Selected to Unselectible)**
-        * 選択しているボーンを選択不可能にします
-        * ―(Choose bone has selected impossible)
-    * **全ての選択不可を解除**
-    * **―(Unlock All Unselect)**
-        * 全ての選択不可設定のボーンを選択可能にします
-        * ―(non-selection of all bone)
-
-* **「3Dビュー」エリア > 「ポーズ」モード > 「W」キー**
-* **―("3D View" Area > "Pose" Mode > "W" Key)**
-    * **カスタムシェイプを作成**
-    * **―(Create CustomShape)**
-        * 選択ボーンのカスタムシェイプを作成します
-        * ―(Creates choice bone shape)
-    * **ウェイトコピー用メッシュを作成**
-    * **―(Create mesh for weight copy)**
-        * 選択中のボーンのウェイトコピーで使用するメッシュを作成します
-        * ―(Creates mesh to use with copy of selected bone weight)
-    * **ボーン名をクリップボードにコピー**
-    * **―(Bone name to Clipboard)**
-        * アクティブボーンの名前をクリップボードにコピーします
-        * ―(Copies Clipboard name of active bone)
-    * **チェーン状ボーンをグリースペンシルに沿わせる**
-    * **―(Fit chain of bones to grease pencil)**
-        * チェーンの様に繋がった選択ボーンをグリースペンシルに沿わせてポーズを付けます
-        * ―(Select bones linked like chain of threading to grease pencil, pose)
-    * **ボーン名を正規表現で置換**
-    * **―(Replace bone names by regular expression)**
-        * (選択中の)ボーン名を正規表現に一致する部分で置換します
-        * ―(In bone name (of choice) to match regular expression replace)
-    * **スローペアレントを設定**
-    * **―(Set SlowParent)**
-        * 選択中のボーンにスローペアレントを設定します
-        * ―(Sets selected bone slow parent)
-    * **ボーン名の XXX.R => XXX_R を相互変換**
-    * **―(Bone name XXX. R => XXX_R juggling)**
-        * ボーン名の XXX.R => XXX_R を相互変換します
-        * ―(Bone name XXX. R => conversion XXX_R)
-    * **ボーン名の XXX.R => 右XXX を相互変換**
-    * **―(Bone names XXX.R => 右XXX)**
-        * ボーン名の XXX.R => 右XXX を相互変換します
-        * ―(Bone names XXX.R => 右XXX)
-    * **ポーズの有効/無効を切り替え**
-    * **―(Enable/Disable Pose)**
-        * アーマチュアのポーズ位置/レスト位置を切り替えます
-        * ―(Toggles pose/rest position of armature)
-    * **対のボーンにコンストレイントをコピー**
-    * **―(Copy constraints to mirror bone)**
-        * 「X.L」なら「X.R」、「X.R」なら「X.L」の名前のボーンへとコンストレイントをコピーします
-        * ―("X.L" If "X.R", "X.R" bone "X.L" name copy constraints)
-    * **ボーン名の連番を削除**
-    * **―(Remove bone name serial number)**
-        * 「X.001」など、連番の付いたボーン名から数字を取り除くのを試みます
-        * ―(Attempts to get rid of numbers from bone with sequential number, such as "X.001)
-    * **物理演算を設定**
-    * **―(Set Rigid Body)**
-        * 選択中の繋がったボーン群に、RigidBodyによる物理演算を設定します
-        * ―(Sets by RigidBody physics led of selected bone set,)
-    * **現ポーズを回転制限に**
-    * **―(Now pose to rotation limit)**
-        * 現在のボーンの回転状態を、IKやコンストレイントの回転制限へと設定します
-        * ―(Current bone rotation sets to rotation limit constraints and IK)
+<details><summary><strong>English</strong></summary><div>
 
 
-## 選択
+### ◆ "3D View" Area > "Pose" Mode > "Pose" Menu > "Constraints" Menu
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_pose_const_EG.png)
+
+</details>
+
+* **Convert IK Rotation Limit to Constraint**<br>
+    Add to selected bones limit rotation constraints which limits are same as their IK settings.<br>
+    　<br>
+
+* **Convert Limit Rotation Constraint to IK Limit**<br>
+    Set selected bones' IK limit rotation settings based on their limit rotation constraints.<br>
+    　<br>
 
 
+### ◆ "3D View" Area > "Pose" Mode > "Pose" Menu > "Show/Hide" Menu
+---------------------------------------
 
-* **「3Dビュー」エリア > 「ポーズ」モード > 「選択」メニュー**
-* **―("3D View" Area > "Pose" Mode > "Select" Menu)**
-    * **連番の付いたボーンを選択**
-    * **―(Select Numbered Bone)**
-        * X.001 のように番号の付いた名前のボーンを選択します
-        * ―(Select bones with number names (example x.001))
-    * **対称のボーンへ選択を移動**
-    * **―(Symmetrical bones move select)**
-        * X.Rを選択中ならX.Lへ選択を変更、X.LならX.Rへ
-        * ―(If you select X.R change selection to X.L, X.L if to X.R)
-    * **同じコンストレイントのボーンを選択**
-    * **―(Select bone same constraints)**
-        * アクティブボーンと同じ種類のコンストレイントを持ったボーンを追加選択します
-        * ―(Select additional bone with active bone and same kind of constraint)
-    * **同じ名前のボーンを選択**
-    * **―(Select bone of same name)**
-        * X X.001 X.002 などのボーン名を同じ名前とみなして選択します
-        * ―(Select bones same names (example X X.001 X.002))
-    * **名前が対称のボーンを追加選択**
-    * **―(Select add name symmetrical bone)**
-        * X.Rを選択中ならX.Lも追加選択、X.LならX.Rも選択
-        * ―(If you select X.R X.L also selected X.R X.L you select additional)
-    * **ボーンの末端まで選択**
-    * **―(Select end of bone)**
-        * 選択ボーンの子 → 子ボーンの子...と最後まで選択していきます
-        * ―(Select bones child-child child's bones. And we will select to end)
-    * **ボーンの根本まで選択**
-    * **―(Select root of bone)**
-        * 選択ボーンの親 → 親ボーンの親...と最後まで選択していきます
-        * ―(Choice bones parent => parent of parent bone. And we will select to end)
-    * **ボーンの経路を選択**
-    * **―(Select path of bones)**
-        * 2つの選択ボーンの経路を選択します
-        * ―(Select bones path)
-    * **右半分を選択**
-    * **―(Select Right Half)**
-        * ボーン群の右半分を選択します(その他設定も有り)
-        * ―(Select right half of bone (other settings are also available))
-    * **ボーンとその経路を選択**
-    * **―(Select bone and path)**
-        * カーソル部分のボーンを選択し、そこまでの経路も選択します
-        * ―(Select path to it, select cursor part bone and)
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_pose_hide_EG.png)
+
+</details>
+
+* **Restrict Selecting (Selected)**<br>
+    Make selected bones unselectable.<br>
+    　<br>
+
+* **Restrict Selecting (Non-Selected)**<br>
+    Make unselected bones unselectable.<br>
+    　<br>
+
+* **Allow Selecting (All)**<br>
+    Make all bones selectable.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Pose" Mode > "Select" Menu
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_select_EG.png)
+
+</details>
+
+* **Select Bones (Sharing Name)**<br>
+    Select bones which names are same as active bone except dot-number and left-right suffix.<br>
+    　<br>
+
+* **Select Bones (Constraint)**<br>
+    Select bones which have same constraints as active bone.<br>
+    　<br>
+
+* **Select Bones (Flipped-Name)**<br>
+    Select bones which have left-right-flipped name of currently selected.<br>
+    　<br>
+
+* **Select Bone (Dot-Number)**<br>
+    Select bones which names end with dot-number.<br>
+    　<br>
+
+* **Select Bones (One Side)**<br>
+    Select bones on one side.<br>
+    　<br>
+
+* **Select Bones (All Children)**<br>
+    Select all children of selected bones.<br>
+    　<br>
+
+* **Select Bones (All Parent)**<br>
+    Select all parents of selected bones.<br>
+    　<br>
+
+* **Select Bones (All Parent & Children)**<br>
+    Select all parents and children of selected bones.<br>
+    　<br>
+
+* **Select Bones (Between Two)**<br>
+    Select bones which exist between two selected bones.<br>
+    　<br>
+
+* **Select Bones to Mouse**<br>
+    Select bones which exist between selected bones and mouse position.<br>
+    　<br>
+
+
+### ◆ "3D View" Area > "Pose" Mode > "Context" Menu (W Key)
+---------------------------------------
+
+<details open='True'><summary>Buttons' positions and sub menus (image)</summary>
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_adv_EG.png)
+
+![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_name_EG.png)
+
+</details>
+
+* **Create Custom Shape**<br>
+    Creates custom shapes of selected bones.<br>
+    　<br>
+
+* **Create Mesh for Weight Copy**<br>
+    Creates mesh to use with copy of selected bone weight.<br>
+    　<br>
+
+* **Copy Bone name to Clipboard**<br>
+    Copy the active bone's name to Clipboard.<br>
+    　<br>
+
+* **Place Bones along Grease Pencil**<br>
+    Place selected bones along designated grease pencil or annotation.<br>
+    　<br>
+
+* **Rename Bones by Regular Expression**<br>
+    Replace selected bones' names by using regular expression".<br>
+    　<br>
+
+* **Set Slow Parent**<br>
+    Set slow parent to selected bone.<br>
+    　<br>
+
+* **Change Suffix**<br>
+    Change selected bones suffixes to designated ones.<br>
+    　<br>
+
+* **Switch Position**<br>
+    Switch pose / rest position of armature.<br>
+    　<br>
+
+* **Copy Constraints to Flipped-Name Bones**<br>
+    Copy selected bones' constraints to bones which have left-right-flipped name.<br>
+    　<br>
+
+* **Remove Dot-Number from Names**<br>
+    Try to remove right-most dot-number from select bones' names.<br>
+    　<br>
+
+* **Create Chain-like Rigid Body Objects**<br>
+    Create chain-like rigid body objects from selected bones, and make these bones follow the objects.<br>
+    　<br>
+
+* **Convert Current Rotation to Limit**<br>
+    Create limit rotation constraint or set IK's rotation limit based on selected bones' current rotation.<br>
+    　<br>
+
+
+</div></details>
+
+
+<details open="True"><summary><strong>日本語</strong></summary><div>
+
+
+### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「ポーズ」メニュー > 「コンストレイント」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_pose_const.png)
+
+</details>
+
+* **IKの回転制限をコンストレイントに変換**<br>
+    選択されたボーンのIKの回転制限設定を、回転制限コンストレイントとして設定します。<br>
+    　<br>
+
+
+* **回転制限コンストレイントをIKの回転制限に変換**<br>
+    選択されたボーンの回転制限コンストレイントを、IKの回転制限設定として設定します。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「ポーズ」メニュー > 「表示/隠す」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_pose_hide.png)
+
+</details>
+
+* **選択を制限 (選択)**<br>
+    選択されたボーンを選択不可能に変更します。<br>
+    　<br>
+
+* **選択を制限 (非選択)**<br>
+    選択されていないボーンを選択不可能に変更します。<br>
+    　<br>
+
+* **選択を許可 (全て)**<br>
+    全てのボーンを選択可能に変更します。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「選択」メニュー
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_select.png)
+
+</details>
+
+* **ボーンを選択 (名前が共通)**<br>
+    アクティブなボーンに対し、名前のドット付き番号や左右の接尾辞以外の部分が同じボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (コンストレイント)**<br>
+    アクティブなボーンと同じコンストレイントを持つボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (対称な名前)**<br>
+    選択されたボーンに対し、その左右が反転した名前のボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (ドット付き番号)**<br>
+    名前の末尾がドット付き番号のボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (片側)**<br>
+    片側のボーンを選択します"。<br>
+    　<br>
+
+* **ボーンを選択 (全ての子)**<br>
+    選択されたボーンの全ての子ボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (全ての親)**<br>
+    選択されたボーンの全ての親ボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (全ての親 & 子)**<br>
+    選択されたボーンの全ての親と子ボーンを選択します。<br>
+    　<br>
+
+* **ボーンを選択 (2つの間)**<br>
+    選択されたボーンからもう1つの選択ボーンまでの間にあるボーンを選択します。<br>
+    　<br>
+
+* **マウス位置までのボーンを選択**<br>
+    選択されたボーンからマウス位置までのボーンを選択します。<br>
+    　<br>
+
+
+### ◆ 「3Dビュー」エリア > 「ポーズ」モード > 「コンテキスト」メニュー (Wキー)
+---------------------------------------
+
+<details open='True'><summary>ボタンの位置とサブメニュー(画像)</summary>
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_adv.png)
+
+![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_special_name.png)
+
+</details>
+
+* **カスタムシェイプを作成**<br>
+    選択ボーンのカスタムシェイプを作成します。<br>
+    　<br>
+
+* **ウェイトコピー用メッシュを作成**<br>
+    選択中のボーンのウェイトコピーで使用するメッシュを作成します。<br>
+    　<br>
+
+* **ボーン名をクリップボードにコピー**<br>
+   アクティブなボーン名をクリップボードにコピーします。<br>
+    　<br>
+
+* **グリースペンシルに沿ってボーンを配置**<br>
+    選択されたボーンを指定したグリースペンシルやアノテーションに沿って配置します。<br>
+    　<br>
+
+* **ボーン名を正規表現で置換**<br>
+    選択されたボーンの名前を、正規表現を使って置換します。<br>
+    　<br>
+
+* **スローペアレントを設定**<br>
+    選択されたボーンにスローペアレントを設定します。<br>
+    　<br>
+
+* **接尾辞を変更**<br>
+    選択されたボーン名の接尾辞を指定した形式に変換します。<br>
+    　<br>
+
+* **日本語の接尾辞に変更**<br>
+    「.R/L」と「\_R/L」を「左/右」に変換します。<br>
+    　<br>
+
+* **位置切り替え**<br>
+    アーマチュアのポーズ位置/レスト位置を切り替えます。<br>
+    　<br>
+
+* **対称なボーンにコンストレイントをコピー**<br>
+    選択されたボーンのコンストレイントを、左右が反転した名前のボーンにコピーします。<br>
+    　<br>
+
+* **名前からドット付き数字を削除**<br>
+    選択されたボーンの名前に対し、末尾のドット付き数字の除去を試みます。<br>
+    　<br>
+
+* **鎖状のリジッドボディオブジェクトを作成**<br>
+    選択されたボーンから鎖状のリジッドボディオブジェクトを作成し、ボーンをそれらに追随させます。<br>
+    　<br>
+
+* **現在の回転を制限に変換**<br>
+    現在のボーンの回転に基づいて、回転制限コンストレイントやIKの回転制限を設定します。<br>
+    　<br>
+
+
+</div></details>
