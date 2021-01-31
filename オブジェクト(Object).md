@@ -1,7 +1,5 @@
 <details><summary><strong>English</strong></summary><div>
 
-[text](#-3d-view-area--object-mode--object-menu)
-
 ### ◆ "3D Viewport" Area > "Object" Mode > "Add" Menu > "Mesh" Menu
 ---------------------------------------
 
@@ -260,8 +258,6 @@
 
 
 <details open="True"><summary><strong>日本語</strong></summary><div>
-
-[test](#-3Dビューエリア--オブジェクトモード--オブジェクトメニュー)
 
 ### ◆ 「3Dビュー」エリア > 「追加」メニュー > 「メッシュ」メニュー
 ---------------------------------------
