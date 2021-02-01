@@ -6,7 +6,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve_shape_EG.png)
+![Buttons' positions](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/curve_shape_EG.png)
 
 </details>
 
@@ -20,7 +20,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve_EG.png)
+![Buttons' positions](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/curve_EG.png)
 
 </details>
 
@@ -65,7 +65,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve_shape.png)
+![ボタンの位置](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/curve_shape.png)
 
 </details>
 
@@ -79,7 +79,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/curve.png)
+![ボタンの位置](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/curve.png)
 
 </details>
 

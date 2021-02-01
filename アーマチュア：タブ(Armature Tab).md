@@ -6,7 +6,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_library_EG.png)
+![Buttons' positions](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/pose_library_EG.png)
 
 </details>
 
@@ -24,7 +24,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_layers_EG.png)
+![Buttons' positions](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/bone_layers_EG.png)
 
 </details>
 
@@ -43,7 +43,7 @@
 
 <details open="True"><summary>Buttons' positions (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/arma_group_EG.png)
+![Buttons' positions](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/arma_group_EG.png)
 
 </details>
 
@@ -65,7 +65,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/pose_library.png)
+![ボタンの位置](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/pose_library.png)
 
 </details>
 
@@ -83,7 +83,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/bone_layers.png)
+![ボタンの位置](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/bone_layers.png)
 
 </details>
 
@@ -102,7 +102,7 @@
 
 <details open="True"><summary>ボタンの位置(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/arma_group.png)
+![ボタンの位置](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/arma_group.png)
 
 </details>
 

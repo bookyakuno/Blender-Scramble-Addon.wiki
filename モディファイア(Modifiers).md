@@ -6,7 +6,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_menu_EG.png)
+![Buttons' positions](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/modi_menu_EG.png)
 
 </details>
 
@@ -48,7 +48,7 @@
 
 <details open="True"><summary>Sub menus (image)</summary>
 
-![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_subsurf_EG.png)
+![Sub menus](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/modi_subsurf_EG.png)
 
 </details>
 
@@ -78,7 +78,7 @@
 
 <details open="True"><summary>Sub menus (image)</summary>
 
-![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_armature_EG.png)
+![Sub menus](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/modi_armature_EG.png)
 
 </details>
 
@@ -123,7 +123,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_menu.png)
+![ボタンの位置](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/modi_menu.png)
 
 </details>
 
@@ -165,7 +165,7 @@
 
 <details open="True"><summary>サブメニュー(画像)</summary>
 
-![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_subsurf.png)
+![サブメニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/modi_subsurf.png)
 
 </details>
 
@@ -196,7 +196,7 @@
 
 <details open="True"><summary>サブメニュー(画像)</summary>
 
-![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/modi_armature.png)
+![サブメニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/modi_armature.png)
 
 </details>
 

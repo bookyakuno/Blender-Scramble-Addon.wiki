@@ -14,12 +14,12 @@
 
 <details open="True"><summary>Buttons' positions(image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_image_EG.png)
+![Buttons' positions](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/image_image_EG.png)
 
 </details>
 <details open="True"><summary>Sub menus (image)</summary>
 
-![Sub menus](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_menu_EG.png)
+![Sub menus](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/image_menu_EG.png)
 
 </details>
 
@@ -127,12 +127,12 @@
 
 <details open="True"><summary>ボタンの位置(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_image.png)
+![ボタンの位置](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/image_image.png)
 
 </details>
 <details open="True"><summary>サブメニュー(画像)</summary>
 
-![サブメニュー](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_menu.png)
+![サブメニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/image_menu.png)
 
 </details>
 
@@ -245,7 +245,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_select_EG.png)
+![Buttons' positions](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/image_select_EG.png)
 
 </details>
 
@@ -266,7 +266,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_select.png)
+![ボタンの位置](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/image_select.png)
 
 </details>
 
@@ -293,7 +293,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_UV_EG.png)
+![Buttons' positions](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/image_UV_EG.png)
 
 </details>
 
@@ -314,7 +314,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_UV.png)
+![ボタンの位置](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/image_UV.png)
 
 </details>
 
@@ -341,7 +341,7 @@
 
 <details open="True"><summary>Buttons' positions and sub menus (image)</summary>
 
-![Buttons' positions](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_view_EG.png)
+![Buttons' positions](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/image_view_EG.png)
 
 </details>
 
@@ -375,7 +375,7 @@
 
 <details open="True"><summary>ボタンの位置とサブメニュー(画像)</summary>
 
-![ボタンの位置](https://github.com/nikogoli/Blender-Scramble-Addon/wiki/images/image_view.png)
+![ボタンの位置](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/image_view.png)
 
 </details>
 
