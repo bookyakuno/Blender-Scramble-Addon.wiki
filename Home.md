@@ -1,3 +1,4 @@
+
 Blenderのかゆいところに手が届くかもしれない機能が詰まったアドオンです。<br>
 <br>
 > This add-on is packed with Blender useful features.<br>
@@ -7,17 +8,17 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 ## ダウンロード
 
 
-**[Release](https://github.com/bookyakuno/Blender-Scramble-Addon/releases)**
+**[最新のリリース / Latest Release](https://github.com/bookyakuno/Blender-Scramble-Addon/releases)**　　→　　**[インストール (Installation)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/01_インストール-(Installation))**
 
-* **[01_インストール (Installation)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/01_%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-(Installation))**
+## 使い方 / How to use
 
+既存のメニューやパネルに様々な項目が追加されるので、それをクリックして実行してください。<br>
+追加された項目には、(基本的に) ![プラグイン](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Plugin.png) のアイコンが表示されています。<br>
+項目の追加場所とその内容については、Wikiの各ページを参照してください。<br>
 
-## 2.8x向けバージョンについて(ver1.0.1-)
-
-
-**Blender2.8x向けバージョンは、完全にアップデートされていません。**<br>
-メニューやボタンがない場合や、ボタンはあるものの反応しない場合・Blender標準機能として実装されて機能が重複している場合などがあります。<br>
-個人で完全に対処しきれないので、バグ報告やプルリクエストがあれば修正されるかも知れません。<br>
+> Various functions are added to Blender's default menus and panels, so click and run these functions.<br>
+> Added functions (usually) have the icon ![Plugin](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Plugin.png).<br>
+> When you want to know where and what functions are added, please check Wiki's pages.
 
 
 ## リンク
@@ -29,40 +30,130 @@ Blenderのかゆいところに手が届くかもしれない機能が詰まっ�
 
 ## もくじ(Index)
 
+* **[インストール (Installation)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/01_%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-(Installation))**
 
-* **[01_インストール (Installation)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/01_%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB-(Installation))**
-* **[02_使い方 (How to use)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/02_%E4%BD%BF%E3%81%84%E6%96%B9-(How-to-use))**
-* **[99_[2.7x] 機能一覧 (List of functions)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_%5B2.7x%5D-%E6%A9%9F%E8%83%BD%E4%B8%80%E8%A6%A7-(List-of-functions))**
-* **[99_ライセンス (License)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-(License))**
-* **[UV(UV)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/UV(UV))**
-* **[その他(Other)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%81%9D%E3%81%AE%E4%BB%96(Other))**
-* **[アーマチュア(Armature)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2(Armature))**
-* **[アーマチュア：タブ(Armature Tab)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%81%E3%83%A5%E3%82%A2%EF%BC%9A%E3%82%BF%E3%83%96(Armature-Tab))**
-* **[ウェイトペイント(Paint Weight)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88%E3%83%9A%E3%82%A4%E3%83%B3%E3%83%88(Paint-Weight))**
-* **[オブジェクト(Object)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88(Object))**
-* **[オブジェクト：タブ(Object Tab)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%82%BF%E3%83%96(Object-Tab))**
-* **[カーブ(Curve)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%AB%E3%83%BC%E3%83%96(Curve))**
-* **[キーフレーム(Keyframe)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%AD%E3%83%BC%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0(Keyframe))**
-* **[サイドバー(Sidebar)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%B5%E3%82%A4%E3%83%89%E3%83%90%E3%83%BC(Sidebar))**
-* **[シェイプキー(Shape Keys)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%B7%E3%82%A7%E3%82%A4%E3%83%97%E3%82%AD%E3%83%BC(Shape-Keys))**
-* **[シーン：タブ(Scene Tab)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%82%B7%E3%83%BC%E3%83%B3%EF%BC%9A%E3%82%BF%E3%83%96(Scene-Tab))**
-* **[テキスト(Text)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88(Text))**
-* **[テクスチャスロット(Texture Slot)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%82%B9%E3%83%AD%E3%83%83%E3%83%88(Texture-Slot))**
-* **[トップバー(Topbar)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%88%E3%83%83%E3%83%97%E3%83%90%E3%83%BC(Topbar))**
-* **[ノード(Node)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%8E%E3%83%BC%E3%83%89(Node))**
-* **[ビュー(View)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%93%E3%83%A5%E3%83%BC(View))**
-* **[ボーン(Bone)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%9C%E3%83%BC%E3%83%B3(Bone))**
-* **[ポーズ(Pose)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%9D%E3%83%BC%E3%82%BA(Pose))**
-* **[マテリアル(Material)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%9E%E3%83%86%E3%83%AA%E3%82%A2%E3%83%AB(Material))**
-* **[メッシュ(Mesh)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%A1%E3%83%83%E3%82%B7%E3%83%A5(Mesh))**
-* **[モディファイア(Modifiers)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%A2%E3%83%87%E3%82%A3%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2(Modifiers))**
-* **[ユーザー設定(User Prefences)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%A6%E3%83%BC%E3%82%B6%E3%83%BC%E8%A8%AD%E5%AE%9A(User-Prefences))**
-* **[レンダー(Render)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC(Render))**
-* **[物理演算(Physics)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E7%89%A9%E7%90%86%E6%BC%94%E7%AE%97(Physics))**
-* **[画像(Image)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E7%94%BB%E5%83%8F(Image))**
-* **[頂点カラー(Vertex Colors)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%AB%E3%83%A9%E3%83%BC(Vertex-Colors))**
-* **[頂点グループ(Vertex Group)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/%E9%A0%82%E7%82%B9%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97(Vertex-Group))**
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Property.png) **プロパティエディターの各タブの機能 (Functions in Property Editor's tabs)**
 
+|       |       |       |       |       |
+| :---- | :---- | :---- | :---- | :---- |
+|  ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Workspace.png) [アクティブツール](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/アクティブツールとワークスペース)<br>　　[Active Tool](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Active-Tool-&-Workspace)  |  ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Render.png) [レンダー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/レンダー-プロパティ)<br>　　[Render](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Render-Property)  |  ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Scene.png) [シーン](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/シーン-プロパティ)<br>　　[Scene](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Scene-Property)  |  ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Object.png) [オブジェクト](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/オブジェクト-プロパティ)<br>　　[Object](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Object-Property)  |  ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Modifier.png) [モディファイア](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/モディファイア-プロパティ)<br>　　[Modifiers](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Modifiers-Property)  |
+| ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Physics.png) [物理演算](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/物理演算-プロパティ)<br>　　[Physics](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Physics-Property) | ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Object_data.png) [頂点グループ](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/頂点グループ-プロパティ)<br>　　[Vertex Group](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Vertex-Group-Property") | ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Object_data.png) [シェイプキー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/シェイプキー-プロパティ)<br>　　[Shape Keys](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Shape-Keys-Property) | ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Object_data.png) [頂点カラー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/頂点カラー-プロパティ)<br>　　[Vertex Colors](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Vertex-Colors-Property) | ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Object_data.png) [UV (日本語)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/UV-プロパティ)<br>　　[UV (English)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/UV-Property) |
+|![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Armature.png) [アーマチュア](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/アーマチュア-プロパティ)<br>　　[Armature](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Armature-Property)|![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone.png) [ボーン](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ボーン-プロパティ)<br>　　[Bone](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Bone-Property)|![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Bone_const.png) [ボーンコンストレイント](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ボーンコンストレイント-プロパティ)<br>　　[Bone-Constraint](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Bone-Constraint-Property)|![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Curve.png) [カーブ](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/カーブ-プロパティ)<br>　　[Curve](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Curve-Property)|  |
+<br>
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png) **3Dビューポート：汎用] / 3D Viewport: Generic**
+
+|      |      |
+|:---- |:---- |
+| [ビュー メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ビュー#-3dビューエリア--ビューメニュー) / [View Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/View#-3d-view-area--view-menu) | [ビュー メニュー： 視点を揃える](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ビュー#-3dビューエリア--ビューメニュー--視点を揃えるメニュー) / [View Menu: Align View](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/View#-3d-view-area--view-menu--align-view-menu) |
+<br>
+
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png)![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Object.png) **オブジェクトモード / Object Mode**
+
+|      |      |     |
+|:---- |:---- |:---- |
+|[選択 メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/オブジェクト#-3dビューポートエリア--選択メニュー)<br>[Select Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Object#-3d-viewport-area--select-menu)|[追加 メニュー：メッシュ](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/オブジェクト#-3dビューポートエリア--追加メニュー--メッシュメニュー)<br>[Add Menu: Mesh](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Object#-3d-viewport-area--add-menu--mesh-menu)|[オブジェクト メニュー：プロパティを変更](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/オブジェクト#-3dビューポートエリア--オブジェクトメニュー--プロパティを変更メニュー)<br>[Object Menu: Change Properties](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Object#-3d-viewport-area--object-menu--change-properties-menu)|
+|[オブジェクト メニュー：表示/隠す](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/オブジェクト#-3dビューポートエリア--オブジェクトメニュー--表示隠すメニュー)<br>[Object Menu: Show/Hide](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Object#-3d-viewport-area--object-menu--showhide-menu)|[オブジェクト メニュー：リンク作成](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/オブジェクト#-3dビューポートエリア--オブジェクトメニュー--リンク作成メニュー-ctrl--lキー)<br>[Object Menu: Make Links](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Object#-3d-viewport-area--object-menu--make-links-menu-ctrl--l-key)|[コンテクストメニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/オブジェクト#-3dビューエリア--オブジェクトモード--コンテクストメニュー-wキー)<br>	[Context Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Object#-3d-view-area--object-mode--context-menu-w-key)|
+<br>
+
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png)![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Edit.png) **編集モード(メッシュ) / Edit Mode (Mesh)**
+
+|      |      |      |      |
+|:---- |:---- |:---- |:---- |
+|[選択 メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/メッシュ#-3dビューエリア--メッシュ編集モード--選択メニュー)<br>[Select Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Mesh#-3d-view-area--mesh-edit-mode--select-menu)|[メッシュ メニュー：モード切り替え](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/メッシュ#-3dビューエリア--メッシュの編集モード--メッシュメニュー--モード切り替えメニュー)<br>[Mesh Menu: Switch Mode](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Mesh#-3d-view-area--edit-mode-with-mesh--mesh-menu--switch-mode-menu)|[メッシュ メニュー：削除](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/メッシュ#-3dビューエリア--メッシュの編集モード--メッシュメニュー--削除メニュー-xキー)<br>[Mesh Menu: Delete](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Mesh#-3d-view-area--edit-mode-with-mesh--delete-menu-x-key)|[メッシュ メニュー：表示/隠す](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/メッシュ#-3dビューエリア--メッシュの編集モード--メッシュメニュー--表示隠すメニュー)<br>[Mesh Menu: Show/Hide](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Mesh#-3d-view-area--edit-mode-with-mesh--mesh-menu--showhide-menu)|
+|[頂点 メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/メッシュ#-3dビューエリア--メッシュの編集モード--頂点メニュー)<br>[Vertex Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Mesh#-3d-view-area--edit-mode-with-mesh--vertex-menu)|[UV メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/メッシュ#-3dビューエリア--メッシュ編集モード--uvメニュー-uキー)<br>[UV Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Mesh#-3d-view-area--mesh-edit-mode--uv-menu-u-key)|[コンテクストメニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/メッシュ#-3dビューエリア--メッシュの編集モード--コンテクストメニュー-wキー)<br>[Context Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Mesh#-3d-view-area--edit-mode-with-mesh--context-menu-w-key)||
+<br>
+
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png)![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Edit.png) **編集モード(アーマチュア) / Edit Mode (Armature)**
+
+|      |      |      |      |
+|:---- |:---- |:---- |:---- |
+|[選択 メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/アーマチュア#-3dビューエリア--アーマチュアの編集モード--選択メニュー)<br>[Select Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Armature#-3d-view-area--edit-mode-with-armature--select-menu)|[アーマチュア メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/アーマチュア#-3dビューエリア--アーマチュアの編集モード--アーマチュアメニュー)<br>[Armature Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Armature#-3d-view-area--edit-mode-with-armature--armature-menu)|[コンテクストメニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/アーマチュア#-3dビューエリア--アーマチュアの編集モード--コンテクストメニューwキー)<br>[Context Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Armature#-3d-view-area--edit-mode-with-armature--context-menu-w-key)|[ボーンオプションを切り替え メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/アアーマチュア#-3dビューエリア--アーマチュアの編集モード--ボーンオプションを切り替えメニューshift--wキー)<br>[Toggle Bone Option Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Armature#-3d-view-area--edit-mode-with-armature---toggle-bone-options-menu-shift--w-key)|
+<br>
+
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png)![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Pose.png) **ポーズモード / Pose Mode**
+
+|      |      |      |      |
+|:---- |:---- |:---- |:---- |
+|[ポーズ メニュー：コンストレイント](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ポーズ#-3dビューエリア--ポーズモード--ポーズメニュー--コンストレイントメニュー)<br>[Pose Menu: Constraint](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Pose#-3d-view-area--pose-mode--pose-menu--constraints-menu)|[ポーズ メニュー：表示/隠す](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ポーズ#-3dビューエリア--ポーズモード--ポーズメニュー--表示隠すメニュー)<br>[Pose Menu: Show/Hide](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Pose#-3d-view-area--pose-mode--pose-menu--showhide-menu)|[選択 メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ポーズ#-3dビューエリア--ポーズモード--選択メニュー)<br>[Select Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Pose#-3d-view-area--pose-mode--select-menu)|[コンテクストメニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ポーズ#-3dビューエリア--ポーズモード--コンテクストメニュー-wキー)<br>[Context Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Pose#-3d-view-area--pose-mode--context-menu-w-key)|
+<br>
+
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png)![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_mode_Weight.png) **ウェイトペイント / Weight Paint**
+
+|      | 
+|:---- |
+|[ウェイト メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ウェイトペイント#-3dビューエリア--ウェイトペイントモード--ウェイトメニュー) / [Weight Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Weight-Paint#-3d-view-area--weight-paint-mode--weights-menu)|
+<br>
+
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_3dview.png) **3Dビューポート：サイドバー / 3D Viewport: Sidebar**
+
+|      |      |      |
+|:---- |:---- |:---- |
+|[アイテム パネル：アイテム](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/サイドバー#-3dビューエリア--サイドバー--アイテムパネル--アイテムサブパネル)<br>[Item Panel: Item](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Sidebar#-3d-view-area--sidebar--item-panel--item-sub-panel)|[ビュー パネル：ビュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/サイドバー#-3dビューエリア--サイドバー--ビューパネル--ビューサブパネル)<br>[View Panel: View](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Sidebar#-3d-view-area--sidebar--view-panel--view-sub-panel)|[ビュー パネル：3Dカーソル](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/サイドバー#-3dビューエリア--プロパティ--ビューパネル--3dカーソルサブパネル)<br>[View Panel: 3D Cursor](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Sidebar#-3d-view-area--sidebar--view-panel--3d-cursor-sub-panel)|
+|[ビュー パネル：コレクション](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/サイドバー#-3dビューエリア--プロパティ--ビューパネル--コレクションサブパネル)<br>[View Panel: Collection](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Sidebar#-3d-view-area--sidebar--view-panel--collection-sub-panel)|[ビュー パネル：トランスフォーム座標系](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/サイドバー#-3dビューエリア--プロパティ--ビューパネル--トランスフォーム座標系サブパネル)<br>[View Panel: Transform Orientation](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Sidebar#-3d-view-area--sidebar--view-panel--transform-orientation-sub-panel)||
+<br>
+
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Topbar.png) **トップバー / Topbar**
+
+|      |      |      |
+|:---- |:---- |:---- |
+|[ファイル メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/トップバー#-トップバー-ファイルメニュー)<br>[File Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Topbar#-topbar-file-menu)|[ファイル メニュー：外部データ](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/トップバー#-トップバー--ファイルメニュー--外部データメニュー)<br>[File Menu: External Data](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Topbar#-topbar--file-menu--external-data-menu)|[レンダー メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/トップバー#-トップバー--レンダーメニュー)<br>[Render Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Topbar#-topbar--render-menu)|
+|[ウィンドウ メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/トップバー#-トップバー--ウィンドウメニュー)<br>[Window Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Topbar#-topbar--window-menu)|[ヘルプ メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/トップバー#-トップバー--ヘルプメニュー)<br>[Help Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Topbar#-topbar--help-menu)||
+<br>
+
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Dopesheet.png) **ドープシート / Dopesheet**
+
+|      |
+|:---- |
+|[キー メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ドープシート#-ドープシートエリア--キーメニュー) / [Key Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Dopesheet#-dope-sheet-area--key-menu)|
+<br>
+
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Text.png) **テキスト / Text**
+
+|      |
+|:---- |
+|[テキスト メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/テキスト#-テキストエディターエリア--テキストメニュー) / [Text Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Text#-text-editor-area--text-menu)|
+<br>
+
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Image.png) **画像/UVエディター / Image/UV Editor**
+
+|      |      |      |      |
+|:---- |:---- |:---- |:---- |
+|[(共通) ビュー メニュー ](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/画像#-uv画像エディターエリア--ビューメニュー)<br>[(Both) View Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Image#-uvimage-editor-area--view-menu)|[(画像エディター) 画像 メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/画像#-画像エディターエリア--画像メニュー)<br>[(Image Editor) Image Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Image#-image-editor-area--image-menu)|[(UVエディター) 選択 メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/画像#-uvエディターエリア--選択メニュー)<br>[(UV Editor) Select Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Image#-uv-editor-area--select-menu)|[(UVエディター) UV メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/画像#-uvエディターエリア--uvメニュー)<br>[(UV Editor) UV Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Image#-uv-editor-area--uv-menu)|
+<br>
+
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Node.png) **シェーダーエディター / Shader Editor**
+
+|      |      | 
+|:---- |:---- |
+|[ビュー メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ノード#-シェーダーエディターエリア--ビューメニュー) / [View Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Node#-shader-editor-area--view-menu)|[ノード メニュー](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ノード#-シェーダーエディターエリア--ノードメニュー) / [Node Menu](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/Node#-shader-editor-area--node-menu)|
+<br>
+
+
+* ![](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/images/icons/Icon_Preference.png) **ユーザー設定 / User Prefences**
+
+|      |      |      | 
+|:---- |:---- |:---- |
+|[アドオン タブ](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ユーザー設定#-ユーザー設定エリア--アドオンタブ-サイドエリア)<br>[Add-ons Tab](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/User-Prefences#-user-prefences-area--add-ons-tab-side-area)|[キーマップ タブ](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ユーザー設定#-ユーザー設定エリア--キーマップタブ-サイドエリア)<br>[Keymap Tab](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/User-Prefences#-user-prefences-area--keymap-tab-side-area)|[ファイルパス タブ](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/ユーザー設定#-ユーザー設定エリア--ファイルパスタブ-サイドエリア)<br>[File Path Tab](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/User-Prefences#-user-prefences-area--file-paths-tab-side-area)|
+<br>
+
+
+* **[ライセンス (License)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9-(License))**
+
+* **[旧版(2.7x版)の機能一覧](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_%5B2.7x%5D-機能一覧-(List-of-functions))**
+
+* **[その他(Other)](https://github.com/bookyakuno/Blender-Scramble-Addon/wiki/99_その他の機能(Other-Function))**
 
 
 ## クレジット
